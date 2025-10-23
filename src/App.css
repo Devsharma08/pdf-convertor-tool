@@ -1,0 +1,148 @@
+/* src/WorksheetStyles.css 
+
+.worksheet-container {
+  font-family: Arial, sans-serif;
+  max-width: 800px; 
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  background: white;
+}
+
+
+h1, h2, h3 {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: 24px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 20px;
+  text-align: center;
+  padding-bottom: 10mm;
+}
+
+h3 {
+  font-size: 18px;
+  font-weight: bold;
+  padding-top: 8mm;
+  padding-bottom: 4mm;
+}
+
+ol {
+  list-style-type: none; /
+  padding-left: 0;
+  margin: 0;
+}
+
+p {
+  padding-bottom: 5mm;
+  text-align: justify;
+}
+
+li, p {
+  page-break-inside: avoid;
+}
+
+.page-break {
+  page-break-before: always;
+}
+
+.answer-key-title {
+  page-break-before: always;
+  text-align: left !important;
+  border-top: 2px solid #ccc;
+  padding-top: 15mm;
+}
+
+*/
+
+/* src/styles/PdfStyles.css */
+
+/* Hide the temporary wrapper from the user's view */
+#pdf-temp-wrapper {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+}
+
+.pdf-wrapper {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.pdf-header {
+  text-align: center;
+  margin-bottom: 20mm;
+}
+
+.pdf-logo {
+  display: block;
+  margin: 0 auto 10mm auto;
+  width: 150px;
+  height: auto;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.subtitle {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.url-label {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.url-link {
+  font-size: 16px;
+  color: blue;
+  text-decoration: underline;
+}
+
+.main-content {
+  text-align: justify;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+}
+
+/* --- Rules for Perfect Pagination & No Cropping --- */
+.main-content h2, .main-content h3, .main-content p, .main-content li {
+  page-break-inside: avoid; /* This is the most important rule */
+}
+
+.main-content h2, .main-content h3 {
+  padding-top: 8mm;
+  padding-bottom: 4mm;
+}
+
+.main-content p, .main-content li {
+  padding-bottom: 5mm;
+}
+
+ol {
+  padding-left: 20px;
+}
+
+.page-break {
+  page-break-before: always;
+}
+
+.legal-terms {
+  font-size: 10px;
+  color: #444;
+  text-align: justify;
+  white-space: pre-wrap;
+  padding-top: 15mm;
+}
